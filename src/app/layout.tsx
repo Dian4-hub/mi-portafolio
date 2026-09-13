@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     type: "website",
     title: "Diana Alexandra Flores Alvites | Portafolio Profesional",
     description: "Construyendo soluciones tecnológicas que generan impacto social mediante innovación, gestión estratégica y liderazgo.",
-    images: ["/assets/profile.png"],
+    images: ["/assets/profile.jpg"],
   }
 };
 

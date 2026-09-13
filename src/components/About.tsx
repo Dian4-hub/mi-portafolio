@@ -1,6 +1,6 @@
 "use client";
 
-import { GraduationCap, Target, Heart } from "lucide-react";
+import { GraduationCap, Award, Heart, Briefcase } from "lucide-react";
 import { motion } from "framer-motion";
 
 export default function About() {
@@ -10,7 +10,7 @@ export default function About() {
       opacity: 1,
       y: 0,
       filter: "blur(0px)",
-      transition: { duration: 0.8, ease: [0.16, 1, 0.3, 1] },
+      transition: { duration: 0.8, ease: [0.16, 1, 0.3, 1] as const },
     },
   };
 
@@ -22,26 +22,31 @@ export default function About() {
       transition: {
         delay: index * 0.15,
         duration: 0.8,
-        ease: [0.16, 1, 0.3, 1],
+        ease: [0.16, 1, 0.3, 1] as const,
       },
     }),
   };
 
-  const stats = [
+  const highlights = [
     {
       icon: <GraduationCap className="text-secondary" size={24} />,
-      title: "Educación",
-      desc: "Universidad Científica del Sur",
+      title: "Educación Universitaria",
+      desc: "Ingeniería Empresarial y de Sistemas (7mo ciclo) — Universidad Científica del Sur (Graduación: 2028)",
     },
     {
-      icon: <Target className="text-secondary" size={24} />,
-      title: "Enfoque",
-      desc: "Gestión TI & Ciberseguridad",
+      icon: <Award className="text-secondary" size={24} />,
+      title: "Certificación Internacional",
+      desc: "Computer Architecture: CPU, Memory & Performance — Princeton University (Coursera, 2025)",
+    },
+    {
+      icon: <Briefcase className="text-secondary" size={24} />,
+      title: "Liderazgo & Gestión Tech",
+      desc: "Directora General en A.R.C.A. Program & Coordinadora de Operaciones en NeoTech Peru",
     },
     {
       icon: <Heart className="text-secondary" size={24} />,
-      title: "Propósito",
-      desc: "Soluciones con Impacto Social",
+      title: "Propósito & STEM",
+      desc: "Innovación GovTech con IA, voluntariado STEM y talleres de internacionalización",
     },
   ];
 
@@ -52,16 +57,16 @@ export default function About() {
         {/* Section Header */}
         <div className="text-center mb-16">
           <span className="text-xs font-semibold uppercase tracking-widest text-secondary mb-2 block">
-            Introducción
+            Perfil Profesional
           </span>
           <h2 className="font-title text-3xl sm:text-4xl font-bold tracking-tight text-white">
             Sobre mí
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-[1.1fr_0.9fr] gap-12 md:gap-16 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-[1.1fr_0.9fr] gap-12 lg:gap-16 items-center">
           
-          {/* Left Side: Paragraphs */}
+          {/* Left Side: Paragraphs based on real CV */}
           <motion.div
             initial="hidden"
             whileInView="visible"
@@ -75,50 +80,46 @@ export default function About() {
               variants={textVariants}
               className="text-lg font-medium text-white leading-relaxed"
             >
-              Soy estudiante de Ingeniería Empresarial y de Sistemas en la Universidad Científica del Sur, apasionada por la innovación, la gestión de proyectos tecnológicos y el desarrollo de soluciones con impacto social.
+              Soy estudiante de <strong className="text-secondary font-semibold">Ingeniería Empresarial y de Sistemas (7mo ciclo)</strong> en la Universidad Científica del Sur, con certificación en Arquitectura de Computadoras por <strong className="text-white font-semibold">Princeton University</strong>.
             </motion.p>
             
             <motion.p
               variants={textVariants}
               className="text-sm sm:text-base text-text-secondary leading-relaxed"
             >
-              Me interesa integrar la tecnología, el análisis estratégico y el liderazgo para resolver problemas reales. Actualmente participo en organizaciones estudiantiles, competencias de innovación y comunidades tecnológicas donde desarrollo habilidades en planificación, gestión de equipos y diseño de soluciones digitales.
+              Cuento con trayectoria comprobada liderando áreas estratégicas, coordinando eventos masivos y desarrollando soluciones tecnológicas con impacto social. Actualmente me desempeño como <strong className="text-white font-semibold">Directora General en el Programa A.R.C.A.</strong> y <strong className="text-white font-semibold">Coordinadora de Operaciones en NeoTech Peru</strong>.
             </motion.p>
             
             <motion.p
               variants={textVariants}
               className="text-sm sm:text-base text-text-secondary leading-relaxed"
             >
-              Mi objetivo profesional es especializarme en{" "}
-              <strong className="text-white font-semibold">
-                Gestión de Proyectos TI, Ciberseguridad, Innovación Tecnológica y Transformación Digital
-              </strong>
-              , contribuyendo al desarrollo de organizaciones más eficientes y seguras.
+              Fui finalista en el <strong className="text-white font-semibold">Innovation Challenge 2026</strong> como Líder de Innovación del proyecto <strong className="text-secondary font-semibold">VANTTI</strong> (solución GovTech con IA para el SAT Lima). Utilizo herramientas avanzadas de IA (como Claude Code) para prototipado rápido, automatización de tareas y gestión estratégica de proyectos.
             </motion.p>
           </motion.div>
 
-          {/* Right Side: Key stats cards */}
-          <div className="flex flex-col gap-6">
-            {stats.map((stat, index) => (
+          {/* Right Side: Key stats & education cards */}
+          <div className="flex flex-col gap-4">
+            {highlights.map((item, index) => (
               <motion.div
-                key={stat.title}
+                key={item.title}
                 custom={index}
                 initial="hidden"
                 whileInView="visible"
                 viewport={{ once: true, margin: "-100px" }}
                 variants={cardVariants}
-                whileHover={{ x: 8 }}
-                className="glass-card rounded-2xl p-5 flex items-center gap-5"
+                whileHover={{ x: 6 }}
+                className="glass-card rounded-2xl p-5 flex items-start gap-4 text-left border border-white/10"
               >
-                <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center shrink-0 border border-primary/15 shadow-[0_0_15px_rgba(37,99,235,0.05)]">
-                  {stat.icon}
+                <div className="w-11 h-11 rounded-xl bg-primary/10 flex items-center justify-center shrink-0 border border-primary/20 shadow-[0_0_15px_rgba(37,99,235,0.1)] mt-0.5">
+                  {item.icon}
                 </div>
-                <div className="text-left">
-                  <h4 className="font-title text-sm font-semibold text-white mb-0.5">
-                    {stat.title}
+                <div className="flex flex-col">
+                  <h4 className="font-title text-sm font-bold text-white mb-1">
+                    {item.title}
                   </h4>
-                  <p className="text-xs sm:text-sm text-text-secondary">
-                    {stat.desc}
+                  <p className="text-xs sm:text-sm text-text-secondary leading-relaxed">
+                    {item.desc}
                   </p>
                 </div>
               </motion.div>

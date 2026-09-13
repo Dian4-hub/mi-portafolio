@@ -29,7 +29,7 @@ export default function Navbar() {
       <motion.header
         initial={{ y: -50, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
-        transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+        transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] as const }}
         className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
           isScrolled
             ? "py-3 bg-[#0B1220]/80 border-b border-white/10 backdrop-blur-xl shadow-lg shadow-black/10"

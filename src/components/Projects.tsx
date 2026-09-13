@@ -1,6 +1,6 @@
 "use client";
 
-import { Check } from "lucide-react";
+import { Check, Award } from "lucide-react";
 import { motion } from "framer-motion";
 
 export default function Projects() {
@@ -18,63 +18,80 @@ export default function Projects() {
       opacity: 1,
       y: 0,
       filter: "blur(0px)",
-      transition: { duration: 0.8, ease: [0.16, 1, 0.3, 1] },
+      transition: { duration: 0.8, ease: [0.16, 1, 0.3, 1] as const },
     },
   };
 
   const projects = [
     {
       title: "VANTTI",
-      subtitle: "Innovation Challenge PUCP × SAT Lima",
-      category: "GovTech / Innovación",
-      role: null,
-      desc: "Lideré un equipo multidisciplinario para desarrollar una solución GovTech orientada a mejorar la experiencia de ciudadanos entre 35 y 60 años en el uso de los servicios digitales del SAT.",
+      subtitle: "Innovation Challenge — Universidad Científica del Sur / SAT Lima (2026)",
+      category: "GovTech / IA Generativa",
+      role: "Líder de Innovación",
+      badge: "Finalista 2026",
+      desc: "Lideré un equipo multidisciplinario en el desarrollo de VANTTI, una solución GovTech que utiliza IA para mejorar el acceso ciudadano a los servicios tributarios del SAT Lima.",
       contributions: [
-        "Liderazgo del equipo y gestión integral del proyecto.",
-        "Investigación de usuarios y definición de funcionalidades principales.",
-        "Diseño de solución, modelo de negocio y estrategia de implementación.",
-        "Presentación del pitch final.",
+        "Liderazgo multidisciplinario en desarrollo de la propuesta GovTech con IA.",
+        "Uso avanzado de Claude (Claude Code) para prototipado rápido y automatización.",
+        "Validación con criterios de accesibilidad e inspección de experiencia de usuario (UX).",
       ],
-      tags: ["Design Thinking", "UX Research", "Business Model Canvas"],
+      tags: ["GovTech", "Claude AI", "Prototipado", "UX Research", "SAT Lima"],
     },
     {
-      title: "NeoTech Perú",
-      subtitle: "Planificación Estratégica",
-      category: null,
-      role: "Directiva",
-      desc: "Participé en la planificación estratégica de NeoTech, una organización enfocada en formar a la próxima generación de ingenieros y líderes tecnológicos de Latinoamérica.",
+      title: "Programa A.R.C.A.",
+      subtitle: "Dirección de Comunidad Tecnológica (Junio 2026 – Presente)",
+      category: "Liderazgo & Dirección",
+      role: "Directora General",
+      badge: "Liderazgo",
+      desc: "Dirección integral de 4 áreas clave (Administrativa, Institucional, Comunidad, y Marketing & Crecimiento) para fortalecer y escalar una comunidad de tecnología.",
       contributions: [
-        "Diseño organizacional y planeamiento estratégico.",
-        "Definición de KPIs y estructuración de áreas internas.",
-        "Gestión de procesos operativos y planeación de actividades anuales.",
+        "Coordinación interfuncional de equipos para proyectos de comunidad tech.",
+        "Diseño e implementación de procesos internos para escalamiento orgánico.",
+        "Planeamiento de estrategias de crecimiento e impacto institucional.",
       ],
-      tags: ["Planeamiento Estratégico", "Diseño Organizacional", "Gestión por Procesos"],
+      tags: ["Directora General", "Gestión de Procesos", "Liderazgo", "Marketing & Growth"],
     },
     {
-      title: "ARCA",
-      subtitle: "Gestión de Comunidad Estudiantil",
-      category: null,
-      role: "Directora de Comunidad",
-      desc: "Lidero la gestión de la comunidad estudiantil impulsando procesos de reclutamiento, integración y desarrollo de voluntarios.",
+      title: "NeoTech Peru",
+      subtitle: "Operaciones y Plataforma Comunitaria (Junio 2026 – Presente)",
+      category: "Operaciones & Eventos",
+      role: "Coordinadora de Operaciones",
+      badge: "+100 Eventos",
+      desc: "Contribución directa en la formalización de NeoTech como organización sin fines de lucro, conectando a la comunidad tecnológica peruana.",
       contributions: [
-        "Reclutamiento y evaluación estructurada de candidatos.",
-        "Organización del onboarding y coordinación con líderes de áreas.",
-        "Gestión del talento y desarrollo de canales de comunicación interna.",
+        "Integración de más de 100 eventos y oportunidades tecnológicas para ~300 personas.",
+        "Organización de 3 eventos presenciales de networking (+60 profesionales en dev, UX y PM).",
+        "Gestión de alianzas y articulación del ecosistema tecnológico en el Perú.",
       ],
-      tags: ["Gestión del Talento", "Onboarding", "Liderazgo de Equipos"],
+      tags: ["Networking", "Operaciones ONG", "Ecosistema Tech", "Comunidad"],
+    },
+    {
+      title: "Migajeando Oportunidades",
+      subtitle: "Internacionalización y Becas (Mayo 2026 – Presente)",
+      category: "Internacionalización",
+      role: "Co-Coordinadora",
+      badge: "+150 Jóvenes",
+      desc: "Organización y ejecución de talleres presenciales y virtuales enfocados en democratizar el acceso a becas y programas de intercambio internacional.",
+      contributions: [
+        "Organización de 4 talleres presenciales sobre becas internacionales alcanzando a +150 jóvenes.",
+        "Ponente en sesiones virtuales y diseño de contenidos informativos.",
+        "Coordinación de expansión regional hacia Áncash, Arequipa y Cusco con organizadores locales.",
+      ],
+      tags: ["Becas Internacionales", "Talleres", "Expansión Regional", "Voluntariado"],
     },
     {
       title: "Inspírate Girl UNI",
-      subtitle: "Fomento STEM y Tecnología",
-      category: null,
-      role: "Área TIC",
-      desc: "Colaboro en iniciativas que fomentan la participación de mujeres en carreras STEM mediante actividades tecnológicas y de innovación.",
+      subtitle: "Desarrollo Web & Difusión STEM (Febrero 2026 – Presente)",
+      category: "Educación STEM & TI",
+      role: "Voluntaria de TI",
+      badge: "Difusión STEM",
+      desc: "Desarrollo de soluciones digitales para la plataforma web de la iniciativa e impartición de charlas para introducir a niñas y adolescentes en el mundo de la tecnología.",
       contributions: [
-        "Soporte técnico y diseño de dinámicas para talleres tecnológicos.",
-        "Organización y mentoría en hackathons de innovación para estudiantes.",
-        "Promoción de diversidad y equidad de género en el sector tecnológico.",
+        "Desarrollo y mantenimiento de soluciones digitales para la plataforma web.",
+        "Participación activa en talleres y charlas de difusión STEM en escuelas públicas.",
+        "Fomento del empoderamiento femenino en ciencia y tecnología.",
       ],
-      tags: ["Iniciativas STEM", "Innovación", "TIC"],
+      tags: ["Desarrollo Web", "Difusión STEM", "Impacto Social", "Plataforma Digital"],
     },
   ];
 
@@ -85,11 +102,14 @@ export default function Projects() {
         {/* Section Header */}
         <div className="text-center mb-16">
           <span className="text-xs font-semibold uppercase tracking-widest text-secondary mb-2 block">
-            Portafolio
+            Experiencia & Proyectos Destacados
           </span>
           <h2 className="font-title text-3xl sm:text-4xl font-bold tracking-tight text-white">
-            Proyectos
+            Proyectos e Iniciativas
           </h2>
+          <p className="text-sm text-text-secondary mt-2 max-w-xl mx-auto">
+            Proyectos reales de innovación tecnológica, liderazgo comunitario e impacto social.
+          </p>
         </div>
 
         {/* Projects Grid */}
@@ -100,29 +120,31 @@ export default function Projects() {
           viewport={{ once: true, margin: "-100px" }}
           className="grid grid-cols-1 lg:grid-cols-2 gap-8"
         >
-          {projects.map((project, index) => (
+          {projects.map((project) => (
             <motion.div
               key={project.title}
               variants={cardVariants}
               whileHover={{ y: -5 }}
-              className="glass-card rounded-2xl p-8 sm:p-10 flex flex-col gap-6 text-left"
+              className="glass-card rounded-2xl p-8 sm:p-10 flex flex-col gap-6 text-left border border-white/10"
             >
               <div className="flex flex-col gap-2">
-                {project.category && (
-                  <span className="text-xs font-semibold text-secondary uppercase tracking-widest">
+                <div className="flex justify-between items-start gap-3">
+                  <span className="text-xs font-bold text-secondary uppercase tracking-widest">
                     {project.category}
                   </span>
-                )}
-                {project.role && (
-                  <span className="self-start px-3 py-1 rounded-full bg-secondary/10 border border-secondary/20 text-secondary text-[11px] font-semibold tracking-wider">
-                    {project.role}
-                  </span>
-                )}
-                <h3 className="font-title text-2xl font-bold text-white tracking-tight">
+                  {project.badge && (
+                    <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-secondary/15 border border-secondary/30 text-secondary text-[11px] font-bold tracking-wider">
+                      <Award size={12} />
+                      {project.badge}
+                    </span>
+                  )}
+                </div>
+
+                <h3 className="font-title text-2xl font-extrabold text-white tracking-tight mt-1">
                   {project.title}
                 </h3>
-                <p className="text-sm font-medium text-text-muted">
-                  {project.subtitle}
+                <p className="text-xs font-semibold text-text-muted">
+                  {project.subtitle} • <span className="text-white">{project.role}</span>
                 </p>
               </div>
 
@@ -132,13 +154,13 @@ export default function Projects() {
                 </p>
 
                 <div className="flex flex-col gap-3">
-                  <h4 className="text-xs sm:text-sm font-semibold text-white tracking-wider uppercase">
-                    Aportes clave:
+                  <h4 className="text-xs font-bold text-white tracking-wider uppercase">
+                    Logros y contribuciones:
                   </h4>
                   <ul className="flex flex-col gap-2">
                     {project.contributions.map((contrib, cIdx) => (
                       <li key={cIdx} className="flex items-start gap-2.5 text-xs sm:text-sm text-text-secondary leading-relaxed">
-                        <span className="w-4 h-4 rounded-full bg-primary/10 flex items-center justify-center border border-primary/20 mt-0.5 shrink-0">
+                        <span className="w-4 h-4 rounded-full bg-primary/15 flex items-center justify-center border border-primary/30 mt-0.5 shrink-0">
                           <Check size={10} className="text-secondary" />
                         </span>
                         {contrib}
@@ -147,11 +169,11 @@ export default function Projects() {
                   </ul>
                 </div>
 
-                <div className="flex flex-wrap gap-2 mt-auto pt-4">
+                <div className="flex flex-wrap gap-2 mt-auto pt-4 border-t border-white/5">
                   {project.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="px-3 py-1 rounded bg-white/2 border border-white/6 text-xs text-text-secondary transition-all group-hover:bg-white/5"
+                      className="px-3 py-1 rounded-xl bg-white/3 border border-white/8 text-xs font-medium text-text-secondary transition-all hover:border-secondary/40 hover:text-white"
                     >
                       {tag}
                     </span>

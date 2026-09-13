@@ -8,6 +8,7 @@ import Projects from "@/components/Projects";
 import Objectives from "@/components/Objectives";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import FloatingContact from "@/components/FloatingContact";
 
 export default function Home() {
   return (
@@ -41,6 +42,9 @@ export default function Home() {
         {/* Contact Form & Social Section */}
         <Contact />
       </main>
+
+      {/* Floating Quick Action Buttons */}
+      <FloatingContact />
 
       {/* Footer & Interactive Mascot */}
       <Footer />
