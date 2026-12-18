@@ -38,6 +38,20 @@ export default function Projects() {
       tags: ["GovTech", "Claude AI", "Prototipado", "UX Research", "SAT Lima"],
     },
     {
+      title: "Fondo Solidario Familiar",
+      subtitle: "Plataforma web de gestión financiera (2026)",
+      category: "Desarrollo Full-Stack",
+      role: "Desarrolladora",
+      badge: "En producción",
+      desc: "Diseñé y desarrollé la plataforma con la que la Junta del Fondo Solidario Familiar administra los aportes, préstamos y cronogramas de pago de sus miembros, reemplazando el registro manual.",
+      contributions: [
+        "Base de datos en Supabase (Postgres) con seguridad por filas (RLS) y permisos según el rol de cada usuario.",
+        "Cálculo automático de cronogramas de pago, con auditoría de cada movimiento del libro.",
+        "Pruebas automatizadas de la lógica y de la base de datos (Vitest y pgTAP) para proteger datos reales.",
+      ],
+      tags: ["Next.js", "TypeScript", "Supabase", "Tailwind CSS", "Claude Code"],
+    },
+    {
       title: "Programa A.R.C.A.",
       subtitle: "Dirección de Comunidad Tecnológica (Junio 2026 – Presente)",
       category: "Liderazgo & Dirección",
